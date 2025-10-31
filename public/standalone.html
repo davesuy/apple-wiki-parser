@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apple iOS Devices Database - Standalone</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.datatables.net/1.13.7/css/dataTables.bootstrap5.min.css" rel="stylesheet">
+    <style>
+        body {
+            padding: 20px;
+            background-color: #f8f9fa;
+        }
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .card {
+            border: none;
+            border-radius: 10px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .table {
+            background-color: white;
+        }
+        .dataTables_wrapper {
+            padding: 20px;
+        }
+        .badge {
+            font-size: 0.75rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container-fluid">
+        <div class="header">
+            <h1>🍎 Apple iOS Devices Database</h1>
+            <p class="mb-0">Browse and search Apple device models, identifiers, and specifications</p>
+            <small class="text-white-50">Standalone Version - No Backend Required</small>
+        </div>
+
+        <div class="card">
+            <div class="card-body">
+                <div class="alert alert-info" id="loadingAlert">
+                    <strong>Loading data...</strong> Please wait while we load the device database.
+                </div>
+                <table id="devicesTable" class="table table-striped table-hover" style="display:none;">
+                    <thead>
+                        <tr>
+                            <th>Generation</th>
+                            <th>Model</th>
+                            <th>Identifier</th>
+                            <th>Internal Name</th>
+                            <th>A Number</th>
+                            <th>Capacity</th>
+                            <th>Finish</th>
+                            <th>BootROM</th>
+                            <th>FCC ID</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="mt-4">
+            <div class="card">
+                <div class="card-body">
+                    <h5>About This Database</h5>
+                    <p>
+                        This standalone HTML page displays Apple iOS device data parsed from
+                        <a href="https://theapplewiki.com/wiki/Models" target="_blank">TheAppleWiki Models</a> page.
+                    </p>
+                    <p class="mb-0">
+                        <strong>Features:</strong>
+                        <span class="badge bg-primary">Client-side Pagination</span>
+                        <span class="badge bg-success">Real-time Search</span>
+                        <span class="badge bg-info">Column Sorting</span>
+                        <span class="badge bg-warning text-dark">No Backend Required</span>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.datatables.net/1.13.7/js/jquery.dataTables.min.js"></script>
+    <script src="https://cdn.datatables.net/1.13.7/js/dataTables.bootstrap5.min.js"></script>
+
+    <script>
+        $(document).ready(function() {
+            // Load data from JSON file
+            $.ajax({
+                url: 'parsed_devices.json',
+                dataType: 'json',
+                success: function(data) {
+                    // Hide loading alert
+                    $('#loadingAlert').hide();
+                    $('#devicesTable').show();
+
+                    // Initialize DataTable with loaded data
+                    $('#devicesTable').DataTable({
+                        data: data,
+                        columns: [
+                            { data: 'generation' },
+                            { data: 'model' },
+                            { data: 'identifier' },
+                            { data: 'internal_name' },
+                            { data: 'a_number' },
+                            { data: 'capacity' },
+                            { data: 'finish' },
+                            { data: 'bootrom' },
+                            { data: 'fcc_id' }
+                        ],
+                        pageLength: 25,
+                        lengthMenu: [[10, 25, 50, 100, -1], [10, 25, 50, 100, "All"]],
+                        order: [[0, 'asc'], [1, 'asc']],
+                        language: {
+                            search: "Search devices:",
+                            lengthMenu: "Show _MENU_ devices per page",
+                            info: "Showing _START_ to _END_ of _TOTAL_ devices",
+                            infoEmpty: "No devices found",
+                            infoFiltered: "(filtered from _MAX_ total devices)",
+                            zeroRecords: "No matching devices found"
+                        },
+                        responsive: true
+                    });
+                },
+                error: function(xhr, status, error) {
+                    $('#loadingAlert')
+                        .removeClass('alert-info')
+                        .addClass('alert-danger')
+                        .html('<strong>Error loading data!</strong> Make sure the parsed_devices.json file is in the same directory as this HTML file.');
+                    console.error('Error loading device data:', error);
+                }
+            });
+        });
+    </script>
+</body>
+</html>
+

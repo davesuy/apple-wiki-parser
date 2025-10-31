@@ -1,0 +1,156 @@
+[
+    {
+        "generation": "iPhone 14",
+        "a_number": "A2894",
+        "bootrom": "iBoot-8419.80.7",
+        "fcc_id": "BCG-E3646A",
+        "internal_name": "D74AP",
+        "identifier": "iPhone15,3",
+        "finish": "Space Black",
+        "capacity": "128GB",
+        "model": "MQ123LL\/A"
+    },
+    {
+        "generation": "iPhone 14",
+        "a_number": "A2894",
+        "bootrom": "iBoot-8419.80.7",
+        "fcc_id": "BCG-E3646A",
+        "internal_name": "D74AP",
+        "identifier": "iPhone15,3",
+        "finish": "Space Black",
+        "capacity": "256GB",
+        "model": "MQ133LL\/A"
+    },
+    {
+        "generation": "iPhone 14",
+        "a_number": "A2894",
+        "bootrom": "iBoot-8419.80.7",
+        "fcc_id": "BCG-E3646A",
+        "internal_name": "D74AP",
+        "identifier": "iPhone15,3",
+        "finish": "Deep Purple",
+        "capacity": "512GB",
+        "model": "MQ143LL\/A"
+    },
+    {
+        "generation": "iPhone 14",
+        "a_number": "A2890",
+        "bootrom": "iBoot-8419.80.7",
+        "fcc_id": "BCG-E3645A",
+        "internal_name": "D73AP",
+        "identifier": "iPhone15,2",
+        "finish": "Gold",
+        "capacity": "128GB",
+        "model": "MQ223LL\/A"
+    },
+    {
+        "generation": "iPhone 13",
+        "a_number": "A2482",
+        "bootrom": "iBoot-8419.60.4",
+        "fcc_id": "BCG-E3540A",
+        "internal_name": "D63AP",
+        "identifier": "iPhone14,2",
+        "finish": "Midnight",
+        "capacity": "128GB",
+        "model": "MN123LL\/A"
+    },
+    {
+        "generation": "iPhone 13",
+        "a_number": "A2482",
+        "bootrom": "iBoot-8419.60.4",
+        "fcc_id": "BCG-E3540A",
+        "internal_name": "D63AP",
+        "identifier": "iPhone14,2",
+        "finish": "Starlight",
+        "capacity": "256GB",
+        "model": "MN133LL\/A"
+    },
+    {
+        "generation": "iPhone 13",
+        "a_number": "A2482",
+        "bootrom": "iBoot-8419.60.4",
+        "fcc_id": "BCG-E3540A",
+        "internal_name": "D63AP",
+        "identifier": "iPhone14,2",
+        "finish": "Product Red",
+        "capacity": "512GB",
+        "model": "MN143LL\/A"
+    },
+    {
+        "generation": "iPad Pro",
+        "a_number": "A2759",
+        "bootrom": "iBoot-8419.80.7",
+        "fcc_id": "BCG-E4009A",
+        "internal_name": "J617AP",
+        "identifier": "iPad14,5",
+        "finish": "Silver",
+        "capacity": "128GB",
+        "model": "MNXH3LL\/A"
+    },
+    {
+        "generation": "iPad Pro",
+        "a_number": "A2759",
+        "bootrom": "iBoot-8419.80.7",
+        "fcc_id": "BCG-E4009A",
+        "internal_name": "J617AP",
+        "identifier": "iPad14,5",
+        "finish": "Space Gray",
+        "capacity": "256GB",
+        "model": "MNXJ3LL\/A"
+    },
+    {
+        "generation": "iPad Air",
+        "a_number": "A2588",
+        "bootrom": "iBoot-8419.60.4",
+        "fcc_id": "",
+        "internal_name": "J407AP",
+        "identifier": "iPad13,16",
+        "finish": "Space Gray",
+        "capacity": "64GB",
+        "model": "MM9E3LL\/A"
+    },
+    {
+        "generation": "iPad Air",
+        "a_number": "A2588",
+        "bootrom": "iBoot-8419.60.4",
+        "fcc_id": "",
+        "internal_name": "J407AP",
+        "identifier": "iPad13,16",
+        "finish": "Pink",
+        "capacity": "256GB",
+        "model": "MM9F3LL\/A"
+    },
+    {
+        "generation": "Apple Watch Series 8",
+        "a_number": "A2773",
+        "bootrom": "",
+        "fcc_id": "",
+        "internal_name": "N140sAP",
+        "identifier": "Watch6,14",
+        "finish": "Midnight",
+        "capacity": "41mm",
+        "model": "MNJ63LL\/A"
+    },
+    {
+        "generation": "Apple Watch Series 8",
+        "a_number": "A2773",
+        "bootrom": "",
+        "fcc_id": "",
+        "internal_name": "N140sAP",
+        "identifier": "Watch6,14",
+        "finish": "Starlight",
+        "capacity": "41mm",
+        "model": "MNJ73LL\/A"
+    },
+    {
+        "generation": "Apple Watch Series 8",
+        "a_number": "A2774",
+        "bootrom": "",
+        "fcc_id": "",
+        "internal_name": "N141sAP",
+        "identifier": "Watch6,15",
+        "finish": "Midnight",
+        "capacity": "45mm",
+        "model": "MNJ83LL\/A"
+    }
+]
